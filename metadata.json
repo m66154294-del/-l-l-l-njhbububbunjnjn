@@ -1,0 +1,6 @@
+{
+  "name": "حوار — مساعد الذكاء الاصطناعي",
+  "description": "مساعد محادثة ذكي وسريع شبيه بـ ChatGPT يدعم البث الفوري للردود والصور والأكواد البرمجية باللغتين العربية والإنجليزية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
